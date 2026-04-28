@@ -1,0 +1,7 @@
+=== USER DATA ===
+Format: UserType|UserId|Name|Email|Phone|Password|RegistrationDate|AdditionalInfo
+===========================================
+Admin|ADMIN001|System Administrator|admin@tourmanagement.com|9999999999|admin123|Tue Apr 07 13:58:13 IST 2026|Super|IT
+Customer|CUST103|Soundarya|sound@email.com|7565634535|Sound@243|Tue Apr 07 14:00:14 IST 2026|0.00|0|17/08/2006|F|Basic
+Customer|CUST102|soundarya|soundarya@gmail.com|2369874126|sou@2006|Tue Apr 07 13:58:13 IST 2026|0.00|0|17/08/2006|F|Basic
+Customer|CUST101|soundarya|soundarya@gmail.com|8072460132|Sou@2006|Tue Apr 07 13:58:13 IST 2026|0.00|0|17/08/2006|F|Basic

@@ -1,0 +1,18 @@
+=== TOUR PACKAGES ===
+Format: PackageId|PackageName|Destination|Type|Duration|Price|Seats|Description
+===========================================
+P1|Himalayan Adventure - Economy|Manali|Economy|5|8400.00|20|Budget-friendly package
+P2|Himalayan Adventure - Standard|Manali|Standard|5|15000.00|20|Comfortable package
+P3|Himalayan Adventure - Premium|Manali|Premium|5|33750.00|15|Luxury package
+P4|Queen of Hills - Economy|Shimla|Economy|4|6720.00|25|Budget-friendly package
+P5|Queen of Hills - Standard|Shimla|Standard|4|12000.00|25|Comfortable package
+P6|Queen of Hills - Premium|Shimla|Premium|4|27000.00|20|Luxury package
+P7|Taj Mahal Heritage - Economy|Agra|Economy|2|4480.00|30|Budget-friendly package
+P8|Taj Mahal Heritage - Standard|Agra|Standard|2|8000.00|30|Comfortable package
+P9|Taj Mahal Heritage - Premium|Agra|Premium|2|18000.00|25|Luxury package
+P10|Royal Rajasthan - Economy|Jaipur|Economy|4|10080.00|22|Budget-friendly package
+P12|Royal Rajasthan - Premium|Jaipur|Premium|4|40500.00|17|Luxury package
+P11|Royal Rajasthan - Standard|Jaipur|Standard|4|18000.00|22|Comfortable package
+P14|Goa Beach Fun - Standard|Goa|Standard|3|10000.00|35|Comfortable package
+P13|Goa Beach Fun - Economy|Goa|Economy|3|5600.00|35|Budget-friendly package
+P15|Goa Beach Fun - Premium|Goa|Premium|3|22500.00|30|Luxury package

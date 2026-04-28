@@ -1,0 +1,4 @@
+=== BOOKINGS ===
+Format: BookingId|CustomerId|PackageId|Seats|TotalAmount|FinalAmount|Status|PaymentStatus|Date|SpecialRequests
+===========================================
+B1001|CUST103|P13|4|17920.00|17920.00|Pending Payment|Unpaid|Tue Apr 07 14:41:27 IST 2026|

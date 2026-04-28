@@ -1,0 +1,8 @@
+=== DESTINATIONS ===
+Format: DestId|Name|Location|State|Country|BestSeason|Climate|Rating|Reviews
+===========================================
+D003|Agra|Yamuna Riverbank|Uttar Pradesh|India|Oct-Mar|Extreme|4.0|0
+D002|Shimla|Himalayan Foothills|Himachal Pradesh|India|Apr-Aug|Cool|4.0|0
+D001|Manali|Kullu Valley|Himachal Pradesh|India|May-Oct|Pleasant|4.0|0
+D005|Goa|Western Coast|Goa|India|Oct-Mar|Tropical|4.0|0
+D004|Jaipur|Thar Desert|Rajasthan|India|Nov-Mar|Dry|4.0|0
